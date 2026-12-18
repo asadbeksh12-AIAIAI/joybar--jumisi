@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="bonkamat"/>
+        <attribute name="authors" value="8Taq"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-18 03:34:33 "/>
+        <attribute name="created" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMTg7IjAyOjU4OjEwICI7MjMyMw=="/>
+        <attribute name="edited" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMTg7IjAzOjM0OjMzICI7MTsyNDMx"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="pin, i, summa, san, balans, tanlaw" type="Integer" array="False" size=""/>
+            <output expression="&quot;pin kirgiz&quot;" newline="True"/>
+            <input variable="san"/>
+            <assign variable="pin" expression="9090"/>
+            <while expression="san != pin">
+                <input variable="san"/>
+                <output expression="&quot;Qate PIN Qaytadan kirgiz&quot;" newline="True"/>
+            </while>
+            <assign variable="tanlaw" expression="-1"/>
+            <assign variable="balans" expression="100000"/>
+            <while expression="tanlaw != 0">
+                <output expression="&quot;1-balans 2-pul aliw 3-pul saliw 0-shigiw&quot;" newline="True"/>
+                <input variable="tanlaw"/>
+                <output expression="&quot;balans &quot; &amp; balans" newline="True"/>
+                <input variable="tanlaw"/>
+            </while>
+        </body>
+    </function>
+</flowgorithm>
